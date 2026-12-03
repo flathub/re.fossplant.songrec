@@ -25,6 +25,7 @@ modules:
     buildsystem: meson
     config-opts:
       - -Dpipewire=disabled
+      - -Dmanpages=disabled
     sources:
       - type: archive
         url: https://github.com/marin-m/SongRec/releases/download/0.8.4/songrec_tarball_0.8.4_for_flathub_build.tar.gz
