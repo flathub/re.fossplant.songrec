@@ -25,10 +25,11 @@ modules:
     buildsystem: meson
     config-opts:
       - -Dpipewire=disabled
+      - -Dmanpages=disabled
     sources:
       - type: archive
-        url: https://github.com/marin-m/SongRec/releases/download/0.8.3/songrec_tarball_0.8.3_for_flathub_build.tar.gz
-        sha256: eb1b9a957a77daa10e3b2a74cfa59b46ff92c7eb513142bc442203f0aac9e45d
+        url: https://github.com/marin-m/SongRec/releases/download/0.8.4/songrec_tarball_0.8.4_for_flathub_build.tar.gz
+        sha256: c1ecacbbc9a53dd1d9ee1c988b1b29ef6ffb432881a0bf5d8f0a0045401cfd96
         x-checker-data:
           type: json
           url: https://api.github.com/repos/marin-m/SongRec/releases/latest
